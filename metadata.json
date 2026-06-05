@@ -1,0 +1,6 @@
+{
+  "name": "Al-Muzaini Brand Re-Labeler & Watermark Eraser",
+  "description": "An interactive utility to easily wipe watermarks or channel names from images and videos, automatically stamping the custom (Al-Muzaini) luxury branding badges alongside saved channel web portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
